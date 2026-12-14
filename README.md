@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Abhinav Sharma 
 - 👀 I’m interested in ...coding
-- 🌱 I’m currently studying ...Bca course
+- 🌱 I’m fresh graduate in ...Bca course
 - 📫 How to reach me ... abhinavsharma9498@gmail.com
 - 😄 Pronouns: ...He
 - ⚡ Fun fact: ...The First "Computer Bug"
